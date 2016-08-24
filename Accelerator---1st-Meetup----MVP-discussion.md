@@ -1,5 +1,7 @@
 ## Challenges
 
+**Wednesday 24th August 2016**
+
 * Disruptor - leader board of journalists/politicians
 * Crowd sourcing facts with gamification
 * Chrome plugin (mozilla web extension) / Facebook App / Website proxy (Genius web annotation)
