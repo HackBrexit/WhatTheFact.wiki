@@ -23,7 +23,6 @@ Nick/Laura- Source external people with the technical skills required for specif
 N.b. Oliver and Faduma have arranged to meet to work on/user test design of Epic 1 on Monday 12 Sept 18:30-20:30
 
 Faduma- Book space at General Assembly for meeting
-
 Oliver- Invite people to meeting
 
 
