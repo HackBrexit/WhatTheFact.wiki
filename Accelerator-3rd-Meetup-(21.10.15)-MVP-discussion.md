@@ -3,15 +3,25 @@
 Epic: Allow user to highlight fact that they wish to challenge; provide user with simple feedback asking them “what's your question?”; user can then input and send their question.
 
 Discussion/Actions:
+
 Tim: Ruby & PHP for back-end- stores question on file and emails it out)
+
 Cedric: Rails vs Sinatra?
+
 Create a different branch so don't use existing code nor throw it away
+
 James: Front-end could just be Hypothesis' open-source code
+
 Tim/James: need to ensure OS license allows us to use Hypothesis’ code
+
 User selects the text - that becomes a text model - can do whatever you want with that; data model will have question and then the piece of text they've highlighted
+
 Cedric: select it - chrome extension - sent as a JSON
+
 James: might know libraries we can use rather than from scratch
+
 Tim: seems to think it will be quite simple (a couple of days work)
+
 
 Question/Action for Laura- Can we use a ThoughtWorks account to create a Hack Brexit account for AWS instance?
 
