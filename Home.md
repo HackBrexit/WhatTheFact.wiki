@@ -4,6 +4,12 @@ Welcome to the WhatTheFact wiki!
 
 * [Accelerator - 1st Meetup 24th August 2016](https://github.com/HackBrexit/WhatTheFact/wiki/Accelerator---1st-Meetup----MVP-discussion)
 
+* [Accelerator - 2nd Meetup 7th September 2016](https://github.com/HackBrexit/WhatTheFact/wiki/Accelerator-2nd-Meetup-MVP-discussion)
+
+* [Accelerator - 3rd Meetup 21st September 2016]
+
+* [Accelerator - 4th Meetup 5th October 2016]
+
 ## Developer notes
 
 * [[Installation of the Chrome extension|ChromExt-Installation]]
