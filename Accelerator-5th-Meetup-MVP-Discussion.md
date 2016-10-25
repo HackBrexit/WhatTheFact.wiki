@@ -18,7 +18,7 @@ Sort error messages and success messages
 
 Currently randomly generating ids- need to generate proper ids with unique identities
 
-N.b. On Github- The heading for the back-end section is misleadingly titled “What The Fact” (which can’t be easily changed for historical issues) whereas the heading for the front-end section is more helpfully titled “What The Fact Frontend”
+N.b. On Github the heading for the back-end section is misleadingly titled “What The Fact” (which can’t be easily changed for historical issues) whereas the heading for the front-end section is more helpfully titled “What The Fact Frontend”
 
 Need to ask users for permissions for ethical reasons
 
