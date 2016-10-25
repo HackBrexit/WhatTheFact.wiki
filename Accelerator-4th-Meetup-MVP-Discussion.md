@@ -1,4 +1,4 @@
-Present- Oliver, James, Cedric, Kylie, Laura 
+19.10.16 Present- Oliver, James, Cedric, Kylie, Laura 
 
 Cedric no longer has time for this project due to imminent CodeFirstGirls commitment, so declared that he wished to handover and sign off the work he’d done at this meeting. Cedric has documented his work on GitHub and will make sure this is left all in good order.
 
