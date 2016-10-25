@@ -33,7 +33,7 @@ Conclusion: idea is a good one but a different product and therefore shelved for
 
 Cedric individually briefed Annette to be set up for working on frontend tech and Andrew for working on backend tech between this and the next meetup.
 
-Tech needs: Biggest immediate need if for someone with skills in Ruby as that is currently the biggest gap in our collective skillset. In an ideal world, we’d like someone to take on the role of technical lead and even better if they could commit on working on the project till final meetup on 14th December. Nick will reach out to the tech community.
+Tech needs: Biggest immediate need is for someone with skills in Ruby as that is currently the biggest gap in our collective skillset. In an ideal world, we’d like someone to take on the role of technical lead and even better if they could commit on working on the project till final meetup on 14th December. Nick will reach out to the tech community.
 
 Kylie did value prop tests which revealed that potential user were most interested in the community aspect.
 
