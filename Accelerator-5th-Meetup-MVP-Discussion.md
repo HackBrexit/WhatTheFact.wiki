@@ -42,6 +42,9 @@ MozFest: We have a slot at MozFest on Sat 29th Nov which is an ideal opportunity
 MozFest Actions: 
 
 Register product with Chrome Store
+
 Write up Getting Started Docs for Devs
+
 Oliver and Kylie to work on wireframes and user stories for devs to work from at MozFest
+
 Update Hackpad in prep for MozFest 
