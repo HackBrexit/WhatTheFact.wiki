@@ -29,7 +29,7 @@ The following table is taken from the [stackshare discussion: DigitalOcean vs He
 
 To appreciate the costs of each service, there is a small amount of understanding required:
 
->Heroku makes use of 'Dynos', each one provides us with a single container, whilst using DigitalOcean would allow us to set >up our own 'virtual machine'.
+>Heroku makes use of 'Dynos', each one provides us with a single 'container', whilst using DigitalOcean would allow us to set up our own 'virtual machine'.
 
 If you want to understand more about this, [This Medium blog-post](https://medium.freecodecamp.com/a-beginner-friendly-introduction-to-containers-vms-and-docker-79a9e3e119b#.xn70obq3s) helped me a lot, but it shouldn't be necessary.
 
@@ -41,6 +41,7 @@ The key piece of understanding needed is:
 
 + $7 per dyno/month.
 + Each dyno is effectively a container providing 512MB of RAM.
++ A rough estimation would be that the single container would allow for 50 users to access the API at any one time.
 + We can easily add new dyno's but the cost will increase pretty fast.
 
 ###DigitalOcean's costs
