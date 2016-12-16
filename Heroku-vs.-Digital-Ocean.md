@@ -8,6 +8,20 @@ Heroku is a Platform as a Service (PaaS). This means that with a Heroku account,
 
 DigitalOcean is Infrastructure as a Service (IaaS). A DigitalOcean account therefore gives us a server. Again this means our API will sit on a computer that is permanently on (this time provided by DigitalOcean), but in order to setup, interact, maintain and deploy code to it, we will need to decide upon and make use of other software.
 
-##Pros of Each
+##+ves of Each
 
 The following table is taken from the [stackshare discussion: DigitalOcean vs Heroku](https://stackshare.io/stackups/digitalocean-vs-heroku):
+
+|Heroku                          |DigitalOcean            |
+|--------------------------------|-----------------------:|
+|Easy to deploy to               |Great value for money   |
+|Free for side projects          |Fast setup              |
+|Simple to scaling               |Simple dashboard        |
+|Huge timesaver                  |Good pricing            |
+|Low Devops skills required      |SQL Server Data Services|
+|Easy to setup                   |Nice eser experience    |
+|Add ons available for everything|Easy configuration      |
+|Better for startups             |Great documentation     |
+|Beginner friendly               |SSH access              |
+|Low learning curve              |Great community         |
+
