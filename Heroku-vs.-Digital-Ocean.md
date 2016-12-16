@@ -25,3 +25,5 @@ The following table is taken from the [stackshare discussion: DigitalOcean vs He
 |Beginner friendly               |SSH access              |
 |Low learning curve              |Great community         |
 
+##Entry level pricing
+
