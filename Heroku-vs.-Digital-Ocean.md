@@ -13,7 +13,7 @@ DigitalOcean is Infrastructure as a Service (IaaS). A DigitalOcean account there
 The following table is taken from the [stackshare discussion: DigitalOcean vs Heroku](https://stackshare.io/stackups/digitalocean-vs-heroku):
 
 |Heroku                          |DigitalOcean            |
-|:--------------------------------|-----------------------:|
+|:-------------------------------|-----------------------:|
 |Easy to deploy to               |Great value for money   |
 |Free for side projects          |Fast setup              |
 |Simple to scaling               |Simple dashboard        |
@@ -25,5 +25,10 @@ The following table is taken from the [stackshare discussion: DigitalOcean vs He
 |Beginner friendly               |SSH access              |
 |Low learning curve              |Great community         |
 
-##Entry level pricing
+##Entry Level Costs
 
+To understand the costs of each service, there is a small amount of understanding required:
+
+> Heroku makes use of the 'container' model, whilst using DigitalOcean would allow us to set up our own 'virtual machine'.
+
+If you want to understand more about this, [This Medium blog-post](https://medium.freecodecamp.com/a-beginner-friendly-introduction-to-containers-vms-and-docker-79a9e3e119b#.xn70obq3s) helped me a lot, but it shouldn't be necessary.
