@@ -27,8 +27,25 @@ The following table is taken from the [stackshare discussion: DigitalOcean vs He
 
 ##Entry Level Costs
 
-To understand the costs of each service, there is a small amount of understanding required:
+To appreciate the costs of each service, there is a small amount of understanding required:
 
-> Heroku makes use of the 'container' model, whilst using DigitalOcean would allow us to set up our own 'virtual machine'.
+>Heroku makes use of 'Dynos', each one provides us with a single container, whilst using DigitalOcean would allow us to set >up our own 'virtual machine'.
 
 If you want to understand more about this, [This Medium blog-post](https://medium.freecodecamp.com/a-beginner-friendly-introduction-to-containers-vms-and-docker-79a9e3e119b#.xn70obq3s) helped me a lot, but it shouldn't be necessary.
+
+The key piece of understanding needed is:
+
+>Containers have limited RAM, this means there is a limit to the amount of processes which can be run at any single time.
+
+###Heroku's costs
+
++ $7 per dyno/month.
++ Each dyno is effectively a container providing 512MB of RAM.
++ We can easily add new dyno's but the cost will increase pretty fast.
+
+###DigitalOcean's costs
+
++ $5 per month.
++ We could make use of around 20 containers with that plan.
++ Maintenance would be required for each container and adding them requires additional setup. 
+
