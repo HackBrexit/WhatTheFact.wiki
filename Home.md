@@ -15,3 +15,5 @@ Welcome to the WhatTheFact wiki!
 ## Developer notes
 
 * [[Installation of the Chrome extension|ChromExt-Installation]]
+
+* [[Heroku vs. Digital Ocean|Heroku-vs.-Digital-Ocean]]
