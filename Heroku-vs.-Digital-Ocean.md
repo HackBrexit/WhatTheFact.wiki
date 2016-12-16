@@ -1,1 +1,13 @@
-Test
+This page looks to compile all research done by team members into the cloud computing services [DigitalOcean](https://www.digitalocean.com/) and [Heroku](https://www.heroku.com/). The primary purpose of this is for the team as a whole to make a decision as to which service to use.
+
+##Heroku
+
+Heroku is a Platform as a Service (PaaS). This means that with a Heroku account, we get a server _and_ the guys at Heroku have created a platform for use with that server. This means that our API will sit on a computer which is permanently on and accessible (the server), and in order to setup, interact, maintain and deploy with it, we will use the Heroku platform as a tool. Crucially, this platform makes use of software which the guys at Heroku have already chosen.
+
+##DigitalOcean
+
+DigitalOcean is Infrastructure as a Service (IaaS). A DigitalOcean account therefore gives us a server. Again this means our API will sit on a computer that is permanently on (this time provided by DigitalOcean), but in order to setup, interact, maintain and deploy code to it, we will need to decide upon and make use of other software.
+
+##Pros of Each
+
+The following table is taken from the [stackshare discussion: DigitalOcean vs Heroku](https://stackshare.io/stackups/digitalocean-vs-heroku):
