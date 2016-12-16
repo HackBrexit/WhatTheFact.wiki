@@ -13,7 +13,7 @@ DigitalOcean is Infrastructure as a Service (IaaS). A DigitalOcean account there
 The following table is taken from the [stackshare discussion: DigitalOcean vs Heroku](https://stackshare.io/stackups/digitalocean-vs-heroku):
 
 |Heroku                          |DigitalOcean            |
-|--------------------------------|-----------------------:|
+|:--------------------------------|-----------------------:|
 |Easy to deploy to               |Great value for money   |
 |Free for side projects          |Fast setup              |
 |Simple to scaling               |Simple dashboard        |
