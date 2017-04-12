@@ -17,3 +17,5 @@ Welcome to the WhatTheFact wiki!
 * [[Installation of the Chrome extension|ChromExt-Installation]]
 
 * [[Heroku vs. Digital Ocean|Heroku-vs.-Digital-Ocean]]
+
+* [[front end code on this repo: https://github.com/HackBrexit/What-the-fact-frontend]]
