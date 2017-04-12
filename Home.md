@@ -18,4 +18,4 @@ Welcome to the WhatTheFact wiki!
 
 * [[Heroku vs. Digital Ocean|Heroku-vs.-Digital-Ocean]]
 
-* [[front end code on this repo: https://github.com/HackBrexit/What-the-fact-frontend]]
+* front end code on this repo: https://github.com/HackBrexit/What-the-fact-frontend
